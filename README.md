@@ -1,2 +1,11 @@
-# odonto-imagem-clinic-dra-beatriz-rangel-e1ad8c
-Clínica odontológica em  — site oficial
+# Odonto Imagem Clinic - Dra. Beatriz Rangel
+
+Site gerado com dados publicos do Google Maps. Layout: Clínica.
+
+## Estrutura
+
+- `index.html` — pagina do site
+- `vercel.json` — config de URLs limpas (sem `.html`)
+- `assets/` — fotos publicas do Google Maps usadas no site
+
+Qualquer commit na branch `main` dispara um novo deploy na Vercel.
